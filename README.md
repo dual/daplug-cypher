@@ -5,7 +5,7 @@
 [![CircleCI](https://circleci.com/gh/dual/daplug-cypher.svg?style=shield)](https://circleci.com/gh/dual/daplug-cypher)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-apache%202.0-blue)](LICENSE)
-[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/paulcruse3/daplug-cypher/issues)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-blue)](https://github.com/dual/daplug-cypher/issues)
 [![PyPI package](https://img.shields.io/pypi/v/daplug-cypher?color=blue&label=pypi%20package)](https://pypi.org/project/daplug-cypher/)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dual_daplug-cypher&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dual_daplug-cypher)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=dual_daplug-cypher&metric=bugs)](https://sonarcloud.io/summary/new_code?id=dual_daplug-cypher)
@@ -291,7 +291,7 @@ Environment variables to override defaults:
 ### Environment Setup
 
 ```bash
-git clone https://github.com/paulcruse3/daplug-cypher.git
+git clone https://github.com/dual/daplug-cypher.git
 cd daplug-cypher
 pipenv install --dev
 ```
