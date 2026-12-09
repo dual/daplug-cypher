@@ -22,13 +22,13 @@ setup(
     packages=find_packages(),
     python_requires=">=3.10",
     install_requires=[
-        "boto3>=1.44.19,<2; python_version >= '3.10'",
+        "boto3>=1.44.21,<2; python_version >= '3.10'",
         "jsonref>=1.1.0,<2; python_version >= '3.7'",
         "pyyaml>=6.0.4,<7; python_version >= '3.10'",
         "simplejson>=4.3.0,<5; python_version >= '2.7' and python_version != '3.0' and python_version != '3.1' and python_version != '3.2' and python_version != '3.3' and python_version != '3.4' and python_version != '3.5' and python_version != '3.6' and python_version != '3.7' and python_version != '3.8'",
         "neo4j>=4.4.13,<5; python_version >= '3.6'",
-        "daplug-core==1.0.0b9; python_version >= '3.10'",
         "typing-extensions>=4.16.0,<5; python_version >= '3.9'",
+        "daplug-core==1.0.0; python_version >= '3.10'",
     ],
     keywords=[
         "cypher",
